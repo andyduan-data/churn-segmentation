@@ -1,0 +1,5 @@
+cluster,customers,median_recency,median_frequency,median_monetary,revenue,pct_customers,pct_revenue,segment
+0,1220,23.0,3.0,707.66,1002636.17,20.85,5.87,Recent light buyers
+1,1110,15.0,13.0,5117.68,12217497.41,18.97,71.58,High-value regulars
+2,2054,398.0,1.0,291.43,697806.21,35.1,4.09,Lapsed one-timers
+3,1468,157.0,5.0,1580.42,3150628.18,25.09,18.46,At-risk mid-value

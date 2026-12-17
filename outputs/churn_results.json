@@ -1,0 +1,22 @@
+{
+  "cutoff": "2011-09-10",
+  "end": "2011-12-09",
+  "window_days": 90,
+  "customers": 5256,
+  "churn_rate": 0.5645,
+  "test_size": 1314,
+  "accuracy": 0.7374,
+  "baseline_accuracy": 0.5647,
+  "baseline_rule": "always predict churned",
+  "roc_auc": 0.8019,
+  "coefficients": {
+    "orders": -0.553,
+    "days_since_last_purchase": 0.437,
+    "total_spend": -0.369,
+    "tenure_days": 0.368,
+    "distinct_products": -0.318,
+    "avg_order_value": 0.073,
+    "returned_value_share": 0.024,
+    "is_uk": -0.01
+  }
+}

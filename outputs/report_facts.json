@@ -1,0 +1,65 @@
+{
+  "raw_rows": 1067371,
+  "pct_missing_or_duplicate": 25.2,
+  "clean_rows": 776577,
+  "customers": 5852,
+  "top_country": "United Kingdom",
+  "top_country_pct_revenue": 83.71,
+  "segments": [
+    {
+      "segment": "Recent light buyers",
+      "customers": 1220,
+      "pct_customers": 20.8,
+      "pct_revenue": 5.9,
+      "median_recency": 23.0,
+      "median_frequency": 3.0,
+      "median_monetary": 707.7
+    },
+    {
+      "segment": "High-value regulars",
+      "customers": 1110,
+      "pct_customers": 19.0,
+      "pct_revenue": 71.6,
+      "median_recency": 15.0,
+      "median_frequency": 13.0,
+      "median_monetary": 5117.7
+    },
+    {
+      "segment": "Lapsed one-timers",
+      "customers": 2054,
+      "pct_customers": 35.1,
+      "pct_revenue": 4.1,
+      "median_recency": 398.0,
+      "median_frequency": 1.0,
+      "median_monetary": 291.4
+    },
+    {
+      "segment": "At-risk mid-value",
+      "customers": 1468,
+      "pct_customers": 25.1,
+      "pct_revenue": 18.5,
+      "median_recency": 157.0,
+      "median_frequency": 5.0,
+      "median_monetary": 1580.4
+    }
+  ],
+  "churn": {
+    "accuracy": 0.7374,
+    "baseline_accuracy": 0.5647,
+    "roc_auc": 0.8019,
+    "churn_rate": 0.5645,
+    "window_days": 90,
+    "coefficients": {
+      "orders": -0.553,
+      "days_since_last_purchase": 0.437,
+      "total_spend": -0.369,
+      "tenure_days": 0.368,
+      "distinct_products": -0.318,
+      "avg_order_value": 0.073,
+      "returned_value_share": 0.024,
+      "is_uk": -0.01
+    }
+  },
+  "valuable_customers_now_at_risk": 875,
+  "their_lifetime_spend": 1567967.0
+}
